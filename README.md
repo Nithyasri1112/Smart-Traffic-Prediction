@@ -94,8 +94,3 @@ Additional features such as Hour and Day were extracted from the Time column to 
 - Model evaluation and prediction.
 - Visualizing classification decision boundaries.
 
-
-
-**Suggested GitHub topics:**
-
-`python` `machine-learning` `svm` `traffic-prediction` `scikit-learn` `data-analysis` `svr` `svc`
